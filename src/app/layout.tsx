@@ -11,7 +11,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
+      <body className="bg-gray-300 w-full overflow-x-hidden">
         <Header/>
         {children}
         <Footer/>

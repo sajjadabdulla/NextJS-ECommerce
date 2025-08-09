@@ -13,8 +13,8 @@ export default async function CategoryPage(props: Props) {
   const Cards = res?.products || [];
 
   return (
-    <section className="text-gray-400 bg-gray-900 body-font">
-      <div className="container px-5 py-24 mx-auto">
+    <section className="text-gray-400 flex flex-col items-center bg-gray-900 body-font">
+      <div className="container  px-5 py-24 mx-auto">
         <div className="flex flex-col">
           <div className="h-1 bg-gray-800 rounded overflow-hidden">
             <div className="w-24 h-full bg-indigo-500"></div>

@@ -5,9 +5,9 @@ import { FaFacebook, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-800 text-gray-300 py-10 ">
+    <footer className="bg-gray-800 text-gray-300 py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
-        {/* Column 1: Logo */}
+        
         <div>
           <h3 className="text-white text-2xl font-bold mb-4">EC SHOP</h3>
           <p className="text-sm">
@@ -15,8 +15,7 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Column 2: Quick Links */}
-        <div>
+        <div className="hidden sm:block">
           <h4 className="text-white font-semibold mb-3">Quick Links</h4>
           <ul className="space-y-2 text-sm">
             <li><Link href="/" className="hover:underline">Home</Link></li>
@@ -26,8 +25,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Column 3: Customer Service */}
-        <div>
+        <div className="hidden sm:block">
           <h4 className="text-white font-semibold mb-3">Customer Service</h4>
           <ul className="space-y-2 text-sm">
             <li><Link href="/faq" className="hover:underline">FAQ</Link></li>
@@ -37,8 +35,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Column 4: Social Media */}
-        <div>
+        <div className="hidden sm:block">
           <h4 className="text-white font-semibold mb-3">Follow Us</h4>
           <div className="flex space-x-4 text-xl">
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">

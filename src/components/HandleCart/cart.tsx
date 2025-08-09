@@ -34,7 +34,7 @@ export default function AddToCartButton({ product}: Props) {
 
   return (
     <button
-      className="inline-flex text-white bg-yellow-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded text-lg"
+      className="inline-flex text-white bg-yellow-500 border-0 py-2 px-10 focus:outline-none hover:bg-indigo-600 rounded text-sm sm:text-lg md:text-sm lg:text-xl xl:text-xl"
       onClick={handleAddToCart}
     >
       Add to Cart

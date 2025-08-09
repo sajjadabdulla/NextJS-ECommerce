@@ -18,7 +18,7 @@ export default function ImageContainer({ productDetails }: ImageContainerProps) 
   return (
     <div className="w-full md:w-[400px]">
       {/* Main Image */}
-      <div className="relative w-full h-[300px] rounded overflow-hidden border border-gray-700 bg-white">
+      <div className="relative w-full h-[400px] rounded overflow-hidden border border-gray-900 bg-gray-100">
         <Image
           src={selectedImage}
           alt={title}
@@ -26,15 +26,12 @@ export default function ImageContainer({ productDetails }: ImageContainerProps) 
           className="object-contain"
           priority
         />
-      </div>
-
-      {/* Thumbnails */}
-        <div className="flex gap-3 mt-4 flex-wrap justify-center">
+         <div className="flex gap-3 mt-4 flex-wrap justify-center flex-col p-2">
           {images.map((img, index) => (
             <div
               key={`${title}-thumb-${index}`}
               onClick={() => setSelectedImage(img)}
-              className={`relative w-16 h-16 border-2 cursor-pointer rounded-md transition duration-200 ${
+              className={`relative w-16 h-16 border-2  bg-white cursor-pointer rounded-md transition duration-200 ${
                 selectedImage === img ? "border-yellow-500" : "border-gray-600"
               }`}
             >
@@ -47,6 +44,10 @@ export default function ImageContainer({ productDetails }: ImageContainerProps) 
             </div>
           ))}
         </div>
+      </div>
+
+      {/* Thumbnails */}
+       
       
     </div>
   );

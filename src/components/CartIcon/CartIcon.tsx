@@ -16,7 +16,7 @@ export default function CartIconWithCount() {
     };
      getCartCount()
 
-   const interval = setInterval(getCartCount, 500); // check every 500ms
+   const interval = setInterval(getCartCount, 500); 
 
   return () => clearInterval(interval);
   }, []);

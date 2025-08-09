@@ -4,7 +4,7 @@ export const GET = async () => {
   const cards = [
     {
       id: "1",
-      title: "Beauty",
+      title: "fragrances",
       discription: "Discover quality products, great prices, and fast delivery—only at EC SHOP. Shop smart, live better.",
       image: "/HomeCategoryImg-1.jpeg",
     },

@@ -17,6 +17,7 @@ export class productServices extends ServiceBase{
     return res.json();
     }
 
+
    static getProductId = async (id:number) => {
         const productResponse = await fetch(this.getUrl('/products/'+ id));
         const product = await productResponse.json()
